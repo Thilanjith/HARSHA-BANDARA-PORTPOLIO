@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Harsha Bandara — Portfolio of a UI/UX Designer & Backend Developer. Projects, skills, and contact information." />
+  <title>Harsha Bandara | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <nav class="navbar" role="navigation" aria-label="Primary">
+      <a class="brand" href="#home" aria-label="Go to homepage">
+        <img src="BLACKLOGO_BLACK LOGO.svg" alt="HB Logo" class="logo-img" loading="lazy">
+        <span class="logo-text">Harsha Bandara</span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+      <ul id="nav-menu" class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="home">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="intro-title">
+      <div class="hero-content">
+        <h1 id="intro-title">Hello, I'm <span>Harsha&nbsp;Bandara</span></h1>
+        <p class="subtitle">UI/UX Designer &amp; Backend Developer</p>
+        <p class="tagline">I design delightful interfaces and build scalable backends.</p>
+        <div class="cta-group">
+          <a class="btn" href="#projects">View My Work</a>
+          <a class="btn " href="#contact">Get in Touch</a>
+          <a class="btn " href="https://drive.google.com/file/d/19osfx8AfXRiz51qKdF9t6rwj5sJSycHV/view?usp=drive_link">DOWNLOAD MY CV</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="my 4to.jpg" alt="Portrait of Harsha Bandara" class="wallimage" loading="lazy">
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about section" aria-labelledby="about-title">
+      <div class="section-header">
+        <h2 id="about-title">About Me</h2>
+        <p class="section-kicker">Who I am</p>
+      </div>
+      <p>
+        I’m a passionate UI/UX designer and backend developer focused on crafting seamless, intuitive digital experiences.
+        I blend creativity with usability to design interfaces that are as functional as they are beautiful. On the backend,
+        I build robust, scalable systems that bring ideas to life with performance and reliability. I love bridging design and
+        engineering to transform concepts into products that delight users and drive results.
+      </p>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="projects section" aria-labelledby="projects-title">
+      <div class="section-header">
+        <h2 id="projects-title">Projects</h2>
+        <p class="section-kicker">Selected Work</p>
+      </div>
+
+      <div class="project-list">
+        <article class="project-card" aria-labelledby="proj1-title">
+          <div class="project-image">
+            <img src="e commerce website.jpg" alt="E‑commerce Platform preview" loading="lazy">
+          </div>
+          <div class="project-body">
+            <h3 id="proj1-title">E‑commerce Platform</h3>
+            <a class="btn" href="e commerce website.jpg">View </a>
+            <p>An elegant online store with a seamless shopping experience, product filtering, cart, and payment integration.</p>
+            <ul class="tech-list" aria-label="Technologies used">
+              <li>React</li><li>Node.js</li><li>Express</li><li>MongoDB</li>
+            </ul>
+            <div class="links">
+              <a href="https://github.com/Thilanjith?tab=projects"target="_blank" rel="noopener">GitHub</a>
+              
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" aria-labelledby="proj2-title">
+          <div class="project-image">
+            <img src="socialmedia.png" alt="Social Mini‑App preview" loading="lazy">
+          </div>
+          <div class="project-body">
+            <h3 id="proj2-title">Social Media Mini‑App</h3>
+            <a class="btn" href="socialmedia.png">View </a>
+            <p>Lightweight social feed with real‑time posts and comments, designed for clarity and speed.</p>
+            <ul class="tech-list" aria-label="Technologies used">
+              <li>Next.js</li><li>Prisma</li><li>PostgreSQL</li><li>Socket.IO</li>
+            </ul>
+            <div class="links">
+              <a href="https://github.com/Thilanjith?tab=projects" target="_blank" rel="noopener">GitHub</a>
+              
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" aria-labelledby="proj3-title">
+          <div class="project-image">
+            <img src="e coomerce.png" alt="Event Booking System preview" loading="lazy">
+          </div>
+          <div class="project-body">
+            <h3 id="proj3-title">Event Booking &amp; Ticketing System</h3>
+            <a class="btn" href="e coomerce.png" >View </a>
+            <p>Seat selection, ticket purchasing, and secure checkout with instant confirmations.</p>
+            <ul class="tech-list" aria-label="Technologies used">
+              <li>Vue</li><li>Firebase</li><li>Cloud Functions</li>
+            </ul>
+            <div class="links">
+              <a href="https://github.com/Thilanjith?tab=projects" target="_blank" rel="noopener">GitHub</a>
+              
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="skills section" aria-labelledby="skills-title">
+      <div class="section-header">
+        <h2 id="skills-title">Skills</h2>
+        <p class="section-kicker">Tools & Technologies</p>
+      </div>
+      <ul class="skills-grid" role="list">
+        <li>HTML5</li>
+        <li>CSS3 / Tailwind</li>
+        <li>JavaScript (ES6+)</li>
+        <li>React / Next.js</li>
+        <li>Node.js / Express</li>
+        <li>MongoDB / PostgreSQL</li>
+        <li>Figma (UI/UX)</li>
+        <li>Git & GitHub</li>
+        <li>REST APIs</li>
+        <li>Firebase</li>
+      </ul>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact section" aria-labelledby="contact-title">
+      <div class="section-header">
+        <h2 id="contact-title">Contact Me</h2>
+        <p class="section-kicker">Let’s build something</p>
+      </div>
+
+      <form class="contact-form" novalidate>
+        <div class="form-field">
+          <label for="name">Your Name</label>
+          <input id="name" name="name" type="text" placeholder="EXAMPLE" required />
+        </div>
+
+        <div class="form-field">
+          <label for="email">Your Email</label>
+          <input id="email" name="email" type="email" placeholder="EX@example.com" required />
+        </div>
+
+        <div class="form-field">
+          <label for="message">Your Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Hi Harsha, I’d like to talk about..." required></textarea>
+        </div>
+
+        <button class="btn" type="submit">Send</button>
+
+        <div class="socials" aria-label="Social links">
+          <a href="harshathilanjith@gmail.com">Email</a>
+          <a href="https://github.com/Thilanjith?tab=projects" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/harsha-bandara-718946367/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <p>© <span id="year"></span> Harsha Bandara. All rights reserved.</p>
+    
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
