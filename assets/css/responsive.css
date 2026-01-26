@@ -1,0 +1,23 @@
+@media (max-width: 900px) {
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    .grid-3 {
+        grid-template-columns: 1fr;
+    }
+
+    .projects {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 520px) {
+    nav a {
+        padding: 8px 10px;
+    }
+
+    .hero-left {
+        padding: 20px;
+    }
+}
